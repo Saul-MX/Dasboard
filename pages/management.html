@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2do Dashboard</title>
+    <link rel="stylesheet" href="../assets/css/reset.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <main class="container">
+        
+        <nav class="navigation">
+
+            <aside class="sidebar__header">
+
+                <div class="logo">
+                    <span class="logo__container-title">IEU</span>
+                </div>
+
+            </aside>
+
+            <ul>
+
+                <li>
+                    <a href="../index.html" class="nav__item">
+                        <span class="icon">
+                            <i class="fa-solid fa-users"></i>
+                        </span>
+                        <span class="title">Usuarios</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="catalogs.html" class="nav__item">
+                        <span class="icon">
+                            <i class="fa-solid fa-desktop"></i>
+                        </span>
+                        <span class="title">Catalogos y Programas</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="calendar.html" class="nav__item">
+                        <span class="icon">
+                            <i class="fa-solid fa-school"></i>
+                        </span>
+                        <span class="title">Calendario academico</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href=""  class="nav__item active">
+                        <span class="icon">
+                            <i class="fa-solid fa-book"></i>
+                        </span>
+                        <span class="title">Gestión de grupos</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="evaluations.html" class="nav__item">
+                        <span class="icon">
+                            <i class="fa-solid fa-newspaper"></i>
+                        </span>
+                        <span class="title">Evaluaciones</span>
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <!-- Main  -->
+        <main class="main">
+            <header class="topbar">
+                <nav class="toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </nav>
+
+                <div class="search">
+                    <label>
+                        <input type="text" placeholder="Buscar Materias...">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </label>
+                </div>
+
+                <figure class="toggle__content-img">
+                    <img src="../assets/imgs/rino__ieu.png" alt="">
+                </figure>
+            </header>
+
+            <!-- Registro de materias-->
+            <section class="questionnaires active">
+
+                <article class="article__grup">
+
+                    <form action="conexión.php" name="management__grup" method="post" class="register__general ">
+
+                        <header class="resgister__header">
+                            <h1 class="register__title ">Grupo</h1>
+                        </header>
+
+                        <main class="register__main ">
+
+                            <section class="register__main__section ">
+
+                                <div class="register__section__box ">
+                                    <label for="management__grup-name">Nombre:<i class="fa-regular fa-face-laugh-beam"></i></label>
+                                    <input type="text" name="management__grup-name" required placeholder="Nombre del grupo">
+                                </div>
+
+                                <div class="register__section__box ">
+
+                                    <label for="management__grup-month">Cuatrimestre:<i class="fa-solid fa-calendar-days"></i></label>
+
+                                    <select name="management__grup-month" id="">
+
+                                        <option value="1">1er cuatrimestre</option>
+                                        <option value="2">2do cuatrimestre</option>
+                                        <option value="3">3er cuatrimestre</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="register__section__box ">
+
+                                    <label for="management__grup-program">Porgrama:<i class="fa-solid fa-filter"></i></label>
+
+                                    <select name="management__grup-program" id="">
+
+                                        <option value="1">Gastronomia</option>
+                                        <option value="2">Turismo</option>
+                                        <option value="3">Contaduria</option>
+
+                                    </select>
+
+                                </div>
+
+                            </section>
+                            
+                        </main>
+
+                        <input type="submit" name="registro" value="Registrar" id="management__grup-btn" class="register__btn">
+                        
+
+                    </form>
+                        
+                </article>
+
+                <article class="article__teacher-matter">
+
+                    <form action="conexión.php" name="management__teacher" method="post" class="register__general ">
+
+                        <header class="resgister__header">
+                            <h1 class="register__title ">Docente - Materia</h1>
+                            <h2 class="register__title ">Grupo</h2>
+                        </header>
+
+                        <main class="register__main ">
+
+                            <section class="register__main__section ">
+
+                                <div class="register__section__box ">
+
+                                    <label for="management__teacher-teacher">Docente:<i class="fa-solid fa-chalkboard-user"></i></label>
+
+                                    <select name="management__teacher-teacher" id="">
+
+                                        <option value="1">Sebastian</option>
+                                        <option value="2">Emmanuel</option>
+                                        <option value="3">Guadalupe</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="register__section__box ">
+
+                                    <label for="management__teacher-matter">Materia:<i class="fa-solid fa-brain"></i></label>
+
+                                    <select name="management__teacher-matter" id="">
+
+                                        <option value="1">Ingenieria de software</option>
+                                        <option value="2">Algebra lineal</option>
+                                        <option value="3">Fisica</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="register__section__box ">
+
+                                    <label for="management__teacher-grup">Grupo:<i class="fa-solid fa-people-group"></i></label>
+
+                                    <select name="management__teacher-grup" id="">
+
+                                        <option value="1">K030</option>
+                                        <option value="2">k028</option>
+                                        <option value="3">K026</option>
+
+                                    </select>
+
+                                </div>
+
+                            </section>
+                            
+                        </main>
+
+                        <input type="submit" name="registro" value="Registrar" id="management__teacher-btn" class="register__btn">
+                        
+
+                    </form>
+                        
+                </article>
+
+                <article class="article__student-matter">
+
+                    <form action="conexión.php" name="management__matter" method="post" class="register__general ">
+
+                        <header class="resgister__header">
+                            <h1 class="register__title ">Alumno materia</h1>
+                        </header>
+
+                        <main class="register__main ">
+
+                            <section class="register__main__section ">
+
+                                <div class="register__section__box ">
+
+                                    <label for="management__matter-student">Alumno:<i class="fa-regular fa-face-laugh-beam"></i></label>
+
+                                    <select name="management__matter-student" id="">
+
+                                        <option value="1">Saul Dominguez</option>
+                                        <option value="2">Salvador Martinez</option>
+                                        <option value="3">Jorge Diego Lopez</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="register__section__box ">
+
+                                    <label for="management__matter-matter">Materia:<i class="fa-solid fa-brain"></i></label>
+
+                                    <select name="management__matter-matter" id="">
+
+                                        <option value="1">Ingenieria de software</option>
+                                        <option value="2">Algebra lineal</option>
+                                        <option value="3">Fisica</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="register__section__box ">
+
+                                    <label for="management__matter-grup">Grupo:<i class="fa-solid fa-people-group"></i></label>
+
+                                    <select name="management__matter-grup" id="">
+
+                                        <option value="1">K030</option>
+                                        <option value="2">k028</option>
+                                        <option value="3">K026</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="register__section__box ">
+
+                                    <label for="management__matter-month">Cuatrimestre:<i class="fa-solid fa-calendar-days"></i></label>
+
+                                    <select name="management__matter-month" id="">
+
+                                        <option value="1">1er cuatrimestre</option>
+                                        <option value="2">2do cuatrimestre</option>
+                                        <option value="3">3er cuatrimestre</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="register__section__box ">
+
+                                    <label for="management__matter-start-date">Fecha registro:<i class="fa-solid fa-address-card"></i></label>
+
+                                    <input type="date" name="management__matter-start-date" required>
+
+                                </div>
+
+                                <div class="register__section__box ">
+                                    
+                                    <label for="management__matter-end-date">Estado:<i class="fa-solid fa-chart-simple"></i></label>
+
+                                    <select name="management__matter-end-date" id="">
+
+                                        <option value="Activo">Activo</option>
+                                        <option value="Inactivo">Inactivo</option>
+                                        <option value="Baja">Baja</option>
+
+                                    </select>
+
+                                </div>
+
+                            </section>
+                            
+                        </main>
+
+                        <input type="submit" name="registro" value="Registrar" id="management__matter-btn" class="register__btn">
+                        
+
+                    </form>
+                        
+                </article>
+
+                <article class="article__student-plan">
+
+                    <form action="conexión.php" name="management__plan" method="post" class="register__general ">
+
+                        <header class="resgister__header">
+                            <h1 class="register__title ">Alumno plan</h1>
+                        </header>
+
+                        <main class="register__main ">
+
+                            <section class="register__main__section ">
+
+                                <div class="register__section__box ">
+
+                                    <label for="management__plan-curriculum">Plan estudio:<i class="fa-solid fa-rectangle-list"></i></label>
+
+                                    <select name="management__plan-curriculum" id="">
+
+                                        <option value="1">Ingenieria en Sistemas</option>
+                                        <option value="2">Gastronomia</option>
+                                        <option value="3">Turismo</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="register__section__box ">
+
+                                    <label for="management__plan-student">Alumno:<i class="fa-regular fa-face-laugh-beam"></i></label>
+
+                                    <select name="management__plan-student" id="">
+
+                                        <option value="1">Saul Dominguez</option>
+                                        <option value="2">Salvador Martinez</option>
+                                        <option value="3">Jorge Diego Lopez</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="register__section__box ">
+
+                                    <label for="management__plan-start-date">Fecha asignación:<i class="fa-solid fa-address-card"></i></label>
+
+                                    <input type="date" name="management__plan-end-date" required>
+
+                                </div>
+
+                                <div class="register__section__box ">
+                                    
+                                    <label for="management__plan-state">Estado:<i class="fa-solid fa-chart-simple"></i></label>
+
+                                    <select name="management__plan-state" id="">
+
+                                        <option value="Activo">Activo</option>
+                                        <option value="Inactivo">Inactivo</option>
+                                        <option value="Baja">Baja</option>
+
+                                    </select>
+
+                                </div>
+
+                            </section>
+                            
+                        </main>
+
+                        <input type="submit" name="registro" value="Registrar" id="management__plan-btn" class="register__btn">
+
+
+                    </form>
+                        
+                </article>
+
+                <article class="article__change-grup">
+
+                    <form action="conexión.php" name="management__change" method="post" class="register__general">
+
+                        <header class="resgister__header">
+                            <h1 class="register__title">Cambio Alumno</h1>
+                            <h2 class="register__title">Grupo</h2>
+                        </header>
+
+                        <main class="register__main">
+
+                            <section class="register__main__section">
+
+                                <div class="register__section__box ">
+
+                                    <label for="management__change-student">Alumno:<i class="fa-regular fa-face-laugh-beam"></i></label>
+
+                                    <select name="management__change-student" id="">
+
+                                        <option value="1">Saul Dominguez</option>
+                                        <option value="2">Salvador Martinez</option>
+                                        <option value="3">Jorge Diego Lopez</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="register__section__box ">
+
+                                    <label for="management__change-grup-org">Grupo origen:<i class="fa-solid fa-street-view"></i></label>
+
+                                    <select name="management__change-grup-org" id="">
+
+                                        <option value="1">K030</option>
+                                        <option value="2">k028</option>
+                                        <option value="3">K026</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="register__section__box ">
+
+                                    <label for="management__change-grup-des">Grupo destino:<i class="fa-solid fa-location-dot"></i></label>
+
+                                    <select name="management__change-grup-des" id="">
+
+                                        <option value="1">K030</option>
+                                        <option value="2">k028</option>
+                                        <option value="3">K026</option>
+
+                                    </select>
+
+                                </div>
+                                
+                                <div class="register__section__box">
+
+                                    <label for="management__change-start-date">Fecha cambio:<i class="fa-solid fa-calendar-check"></i></label>
+
+                                    <input type="date" name="management__change-end-date" required>
+
+                                </div>
+
+                                <div class="register__section__box ">
+
+                                    <label for="management__change-reason">Motivo:<i class="fa-solid fa-file"></i></label>
+
+                                    <select name="management__change-reason" id="">
+
+                                        <option value="1">Esta wey</option>
+                                        <option value="2">No le gusto</option>
+                                        <option value="3">No es bueno el cawn</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="register__section__box ">
+
+                                    <label for="management__change-authorized">Autorizado por:<i class="fa-solid fa-pen-nib"></i></label>
+
+                                    <select name="management__change-authorized" id="">
+
+                                        <option value="1">Concepcion</option>
+                                        <option value="2">Saul</option>
+                                        <option value="3">Angelica</option>
+
+                                    </select>
+
+                                </div>
+
+                            </section>
+                            
+                        </main>
+
+                        <input type="submit" name="registro" value="Registrar" id="management__change-btn" class="register__btn">
+                        
+
+                    </form>
+                        
+                </article>
+
+                
+
+            </section>
+
+            <!-- Orden detallada de la lista -->
+            <section class="section__details-list">
+                <article class="details__list-user">
+                    <header class="details__list__header-user">
+                        <h2>Lista de Materias</h2>
+                    </header>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <td>Nombre</td>
+                                <td>Apellidos</td>
+                                <td>Telefono</td>
+                                <td>Estatus</td>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>Sebastian</td>
+                                <td>Camargo</td>
+                                <td>2223018506</td>
+                                <td><span class="status delivered">Bueno</span></td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </article>
+            </section>
+        </main>
+    </main>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+
+</html>

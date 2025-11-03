@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2do Dashboard</title>
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="light-mode">
+    <main class="container">
+        <nav class="navigation">
+            <aside class="sidebar__header">
+                <div class="logo">
+                    <span class="logo__container-title">IEU</span>
+                </div>
+            </aside>
+
+            <ul>
+
+                <li>
+                    <a href="" class="nav__item active">
+                        <span class="icon">
+                            <i class="fa-solid fa-users"></i>
+                        </span>
+                        <span class="title">Usuarios</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="pages/catalogs.html" class="nav__item">
+                        <span class="icon">
+                            <i class="fa-solid fa-desktop"></i>
+                        </span>
+                        <span class="title">Catalogos y Programas</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="pages/calendar.html" class="nav__item">
+                        <span class="icon">
+                            <i class="fa-solid fa-school"></i>
+                        </span>
+                        <span class="title">Calendario academico</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="pages/management.html"  class="nav__item">
+                        <span class="icon">
+                            <i class="fa-solid fa-book"></i>
+                        </span>
+                        <span class="title">Gestión de grupos</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="pages/evaluations.html" class="nav__item">
+                        <span class="icon">
+                            <i class="fa-solid fa-newspaper"></i>
+                        </span>
+                        <span class="title">Evaluaciones</span>
+                    </a>
+                </li>
+
+            </ul>
+
+            <!--<footer class="navigation__footer"> container 
+
+                <h1>🌓 Cambia el Tema</h1>
+
+                <div class="toggle-btn" id="themeToggle">
+                    <span class="icon moon">🌙</span>
+                    <span class="icon sun">☀️</span>
+                </div>
+
+                <p class="description" id="modeText">Modo Claro Activado</p>
+
+            </footer>-->
+        </nav>
+
+        <!-- Main  -->
+        <main class="main">
+            <header class="topbar">
+                <nav class="toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </nav>
+
+                <div class="search">
+                    <label>
+                        <input type="text" placeholder="Buscar__usuario">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </label>
+                </div>
+
+                <figure class="toggle__content-img">
+                    <img src="assets/imgs/rino__ieu.png" alt="">
+                </figure>
+            </header>
+
+            <!-- Registro -->
+            <section class="questionnaires active">
+
+                <article class="article__users">
+
+                    <form action="conexión.php" name="register__users" method="post" class="register__general">
+
+                        <header class="resgister__header-user">
+                            <h1 class="register__title">Registro</h1>
+                        </header>
+
+                        <main class="register__main register__main-user">
+
+                            <section class="register__main__section">
+
+                                <div class="register__section__box">
+                                    <label for="nombre">Nombre:<i class="fa-regular fa-face-laugh-beam"></i></label>
+                                    <input type="text" name="nombre" required placeholder="Saul">
+                                </div>
+
+                                <div class="register__section__box">
+                                    <label for="apellido">Apellidos:<i class="fa-regular fa-font-awesome"></i></label>
+                                    <input type="text" name="apellido" required placeholder="Dominguez Torres">
+                                </div>
+
+                                <div class="register__section__box">
+                                    <label for="matricula">Matricula:<i class="fa-regular fa-id-card"></i></label>
+                                    <input type="number" name="matricula" required placeholder="202020" min="1000" max="999999" minlength="4" maxlength="6" step="1" pattern="[0-9] {4,6}" inputmode="numeric">
+                                </div>
+
+                                <div class="register__section__box">
+                                    <label for="correo">Correo:<i class="fa-regular fa-envelope"></i></label>
+                                    <input type="email" name="correo" required placeholder="ejemplo@gmail.com">
+                                </div>
+
+                                <div class="register__section__box">
+                                    <label for="contrasena">Contraseña:<i class="fa-solid fa-lock"></i></label>
+                                    <input type="password" name="contrasena" required placeholder="2KtL14\sn+">
+                                </div>
+
+                                <div class="register__section__box">
+                                    <label for="numeric">Telefono:<i class="fa-solid fa-phone"></i></label>
+                                    <input type="number" name="telefono" required placeholder="2223018501" min="1000000000" max="9999999999999" minlength="10" maxlength="13" step="1" pattern="[0-9] {10,13}" inputmode="numeric">
+                                </div>
+
+                                <div class="register__section__box">
+                                    <label for="id__rol-user">Rol:<i class="fa-solid fa-user-plus"></i></label>
+                                    <select name="id__rol-user" id="">
+
+                                        <option value="1">Estudiante</option>
+                                        <option value="2">Docente</option>
+                                        <option value="3">Cordinador</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="register__section__box">
+                                    <label for="estado">Estado:<i class="fa-solid fa-user-plus"></i></label>
+                                    <select name="estado" id="">
+
+                                        <option value="Activo">Activo</option>
+                                        <option value="Inactivo">Inactivo</option>
+                                        <option value="Suspendido">Suspendido</option>
+
+                                    </select>
+
+                                </div>
+
+                            </section>
+                            
+                        </main>
+
+                        <input type="submit" name="registro" value="Registrarse" id="user__register-btn" class="register__btn">
+
+                    </form>
+                        
+                </article>
+
+            </section>
+
+            <!-- Orden detallada de la lista -->
+            <section class="section__details-list">
+                <article class="details__list-user">
+                    <header class="details__list__header-user">
+                        <h2>Lista Alumnos</h2>
+                    </header>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <td>Nombre</td>
+                                <td>Apellidos</td>
+                                <td>Telefono</td>
+                                <td>Estatus</td>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>Sebastian</td>
+                                <td>Camargo</td>
+                                <td>2223018506</td>
+                                <td><span class="status delivered">Bueno</span></td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </article>
+            </section>
+        </main>
+    </main>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

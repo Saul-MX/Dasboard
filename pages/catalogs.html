@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2do Dashboard</title>
+    <link rel="stylesheet" href="../assets/css/reset.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <main class="container">
+        <nav class="navigation">
+            <aside class="sidebar__header">
+                <div class="logo">
+                    <span class="logo__container-title">IEU</span>
+                </div>
+            </aside>
+            <ul>
+
+                <li>
+                    <a href="../index.html" class="nav__item">
+                        <span class="icon">
+                            <i class="fa-solid fa-users"></i>
+                        </span>
+                        <span class="title">Usuarios</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="" class="nav__item active">
+                        <span class="icon">
+                            <i class="fa-solid fa-desktop"></i>
+                        </span>
+                        <span class="title">Catalogos y Programas</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="calendar.html" class="nav__item">
+                        <span class="icon">
+                            <i class="fa-solid fa-school"></i>
+                        </span>
+                        <span class="title">Calendario academico</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="management.html"  class="nav__item">
+                        <span class="icon">
+                            <i class="fa-solid fa-book"></i>
+                        </span>
+                        <span class="title">Gestión de grupos</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="evaluations.html" class="nav__item">
+                        <span class="icon">
+                            <i class="fa-solid fa-newspaper"></i>
+                        </span>
+                        <span class="title">Evaluaciones</span>
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <!-- Main  -->
+        <main class="main">
+            <header class="topbar">
+                <nav class="toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </nav>
+
+                <div class="search">
+                    <label>
+                        <input type="text" placeholder="Buscar Programa...">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </label>
+                </div>
+
+                <figure class="toggle__content-img">
+                    <img src="../assets/imgs/rino__ieu.png" alt="">
+                </figure>
+            </header>
+
+            <!-- Registro de programa-->
+            <section class="questionnaires active">
+
+                <article class="article__program">
+
+                    <form action="conexión.php" name="register__program" method="post" class="register__general">
+
+                        <header class="resgister__header-program">
+                            <h1 class="register__title">Programa</h1>
+                        </header>
+
+                        <main class="register__main">
+
+                            <section class="register__main__section">
+
+                                <div class="register__section__box">
+                                    <label for="catalogs__program-cycle">Ciclo academico:<i class="fa-solid fa-arrows-spin"></i></label>
+                                    <input type="text" name="catalogs__program-cycle" required placeholder="no se que poner">
+                                </div>
+
+                                <div class="register__section__box">
+                                    <label for="nombre">Nombre:<i class="fa-solid fa-signature"></i></label>
+                                    <input type="text" name="nombre" required placeholder="Nombre...">
+                                </div>
+
+                                <div class="register__section__box">
+                                    <label for="duracion">Duracion:<i class="fa-solid fa-calendar-days"></i></label>
+                                    <input type="text" name="duracion" required placeholder="Duracion...">
+                                </div>
+
+                            </section>
+                            
+                        </main>
+
+                        <input type="submit" name="catalogs__program-register" value="Registrarse" id="catalogs__program-btn" class="register__btn">
+
+                    </form>
+                        
+                </article>
+
+                <article class="article__curriculum">
+
+                    <form action="conexión.php" name="register__curriculum" method="post" class="register__general">
+
+                        <header class="resgister__header">
+                            <h1 class="register__title">Plan de estudios</h1>
+                        </header>
+
+                        <main class="register__main">
+
+                            <section class="register__main__section">
+
+                                <div class="register__section__box">
+                                    <label for="nombre">Nombre:<i class="fa-regular fa-face-laugh-beam"></i></label>
+                                    <input type="text" name="nombre" required placeholder="Saul">
+                                </div>
+
+                                <div class="register__section__box">
+                                    <label for="clave">Clave:<i class="fa-solid fa-lock"></i></label>
+                                    <input type="text" name="clave" required placeholder="2KtL14\sn+">
+                                </div>
+
+                                <div class="register__section__box">
+                                    <label for="catalogs__curriculum-program">Programa:<i class="fa-solid fa-filter"></i></label>
+                                    <select name="catalogs__curriculum-program" id="">
+
+                                        <option value="1">Ingenieria en Sistemas</option>
+                                        <option value="2">Gastronomia</option>
+                                        <option value="3">Turismo</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="register__section__box">
+                                    <label for="catalogs__curriculum-state">Estado:<i class="fa-solid fa-pen-to-square"></i></label>
+                                    <select name="catalogs__curriculum-state" id="">
+
+                                        <option value="Activo">Activo</option>
+                                        <option value="Inactivo">Inactivo</option>
+                                        <option value="Suspendido">Suspendido</option>
+
+                                    </select>
+
+                                </div>
+
+                            </section>
+                            
+                        </main>
+
+                        <input type="submit" name="registro" value="Registrarse" id="catalogs__curriculum-btn" class="register__btn">
+
+                    </form>
+                        
+                </article>
+
+                <article class="article__subject">
+
+                    <form action="conexión.php" name="register__subject" method="post" class="register__general ">
+
+                        <header class="resgister__header">
+                            <h1 class="register__title ">Materia</h1>
+                        </header>
+
+                        <main class="register__main ">
+
+                            <section class="register__main__section ">
+
+                                <div class="register__section__box ">
+                                    <label for="catalogs__subject-name">Nombre:<i class="fa-solid fa-book"></i></label>
+                                    <input type="text" name="catalogs__subject-name" required placeholder="Saul">
+                                </div>
+
+                                <div class="register__section__box ">
+                                    <label for="catalogs__subject-clue">Clave:<i class="fa-solid fa-lock"></i></label>
+                                    <input type="number" name="catalogs__subject-clue" required placeholder="2KtL14\sn+">
+                                </div>
+
+                                <div class="register__section__box ">
+                                    <label for="catalogs__subject-credits">Creditos:<i class="fa-solid fa-cedi-sign"></i></label>
+                                    <input type="text" name="catalogs__subject-credits" required placeholder="2KtL14\sn+">
+                                </div>
+
+                                <div class="register__section__box ">
+                                    <label for="catalogs__subject-hrs/sem">Hrs/sem:<i class="fa-solid fa-clock"></i></label>
+                                    <input type="number" name="catalogs__subject-hrs/sem" required placeholder="2KtL14\sn+">
+                                </div>
+
+                                <div class="register__section__box ">
+                                    <label for="catalogs__subject-curriculum">Plan estudio:<i class="fa-solid fa-filter"></i></label>
+                                    <select name="catalogs__subject-curriculum" id="">
+
+                                        <option value="1">Ingenieria en Sistemas</option>
+                                        <option value="2">Gastronomia</option>
+                                        <option value="3">Turismo</option>
+
+                                    </select>
+
+                                </div>
+
+                            </section>
+                            
+                        </main>
+
+                        <input type="submit" name="registro" value="Registrarse" id="catalogs__subject-btn" class="register__btn">
+
+                    </form>
+                        
+                </article>
+
+                <article class="article__matter-plan">
+
+                    <form action="conexión.php" name="catalogs__matter-plan" method="post" class="register__general ">
+
+                        <header class="resgister__header">
+                            <h1 class="register__title ">Plan materia</h1>
+                        </header>
+
+                        <main class="register__main ">
+
+                            <section class="register__main__section ">
+
+                                <div class="register__section__box ">
+
+                                    <label for="catalogs__matter-plan-curriculum">Plan estudio:<i class="fa-solid fa-address-book"></i></label>
+
+                                    <select name="catalogs__matter-plan-curriculum" id="">
+
+                                        <option value="1">Ingenieria en Sistemas</option>
+                                        <option value="2">Gastronomia</option>
+                                        <option value="3">Turismo</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="register__section__box ">
+
+                                    <label for="catalogs__matter-plan-matter">Materia:<i class="fa-solid fa-brain"></i></label>
+
+                                    <select name="catalogs__matter-plan-matter" id="">
+
+                                        <option value="1">Ingenieria de software</option>
+                                        <option value="2">Desarrollo web</option>
+                                        <option value="3">Algebra lineal</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="register__section__box ">
+
+                                    <label for="catalogs__matter-plan-month">Cuatrimestre:<i class="fa-solid fa-calendar-days"></i></label>
+
+                                    <select name="catalogs__matter-plan-month" id="">
+
+                                        <option value="1">1er Cuatrimestre</option>
+                                        <option value="2">2do Cuatrimestre</option>
+                                        <option value="3">3er Cuatrimestre</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="register__section__box ">
+
+                                    <label for="catalogs__matter-plan-optional">Optativa:<i class="fa-solid fa-question"></i></label>
+
+                                    <select name="catalogs__matter-plan-optional" id="">
+
+                                        <option value="1">Si</option>
+                                        <option value="2">No</option>
+
+                                    </select>
+
+                                </div>
+
+                            </section>
+                            
+                        </main>
+
+                        <input type="submit" name="catalogs__matter-plan-btn" value="Registrarse" id="" class="register__btn">
+
+                    </form>
+                        
+                </article>
+
+            </section>
+
+            <!-- Orden detallada de la lista -->
+            <section class="section__details-list">
+                <article class="details__list-user">
+                    <header class="details__list__header-user">
+                        <h2>Lista de Programa</h2>
+                    </header>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <td>Nombre</td>
+                                <td>Apellidos</td>
+                                <td>Telefono</td>
+                                <td>Estatus</td>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>Sebastian</td>
+                                <td>Camargo</td>
+                                <td>2223018506</td>
+                                <td><span class="status delivered">Bueno</span></td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </article>
+            </section>
+        </main>
+    </main>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+
+</html>

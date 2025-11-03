@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2do Dashboard</title>
+    <link rel="stylesheet" href="../assets/css/reset.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <main class="container">
+        
+        <nav class="navigation">
+
+            <aside class="sidebar__header">
+
+                <div class="logo">
+                    <span class="logo__container-title">IEU</span>
+                </div>
+
+            </aside>
+
+            <ul>
+
+                <li>
+                    <a href="../index.html" class="nav__item">
+                        <span class="icon">
+                            <i class="fa-solid fa-users"></i>
+                        </span>
+                        <span class="title">Usuarios</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="catalogs.html" class="nav__item">
+                        <span class="icon">
+                            <i class="fa-solid fa-desktop"></i>
+                        </span>
+                        <span class="title">Catalogos y Programas</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="calendar.html" class="nav__item">
+                        <span class="icon">
+                            <i class="fa-solid fa-school"></i>
+                        </span>
+                        <span class="title">Calendario academico</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="management.html"  class="nav__item">
+                        <span class="icon">
+                            <i class="fa-solid fa-book"></i>
+                        </span>
+                        <span class="title">Gestión de grupos</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="" class="nav__item active">
+                        <span class="icon">
+                            <i class="fa-solid fa-newspaper"></i>
+                        </span>
+                        <span class="title">Evaluaciones</span>
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <!-- Main  -->
+        <main class="main">
+            <header class="topbar">
+                <nav class="toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </nav>
+
+                <div class="search">
+                    <label>
+                        <input type="text" placeholder="Buscar Plan de Estudios...">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </label>
+                </div>
+
+                <figure class="toggle__content-img">
+                    <img src="../assets/imgs/rino__ieu.png" alt="">
+                </figure>
+            </header>
+
+            <!-- Registro de Evaluacion-->
+            <section class="questionnaires active">
+
+                <article class="article__evaluation-types">
+
+                    <form action="conexión.php" name="evaluation__types" method="post" class="register__general">
+
+                        <header class="resgister__header">
+                            <h1 class="register__title">Tipo evaluacion</h1>
+                        </header>
+
+                        <main class="register__main">
+
+                            <section class="register__main__section">
+
+                                <div class="register__section__box ">
+
+                                    <label for="evaluation__types-name">Nombre:<i class="fa-solid fa-magnifying-glass"></i></label>
+
+                                    <select name="evaluation__types-name" id="">
+
+                                        <option value="1">Actividad Inividual</option>
+                                        <option value="2">Actividad Colab</option>
+                                        <option value="3">Proyecto</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="register__section__box">
+                                    <label for="evaluation__types-description">Descripcion:<i class="fa-solid fa-align-left"></i></label>
+                                    <input type="text" name="evaluation__types-description" required placeholder="Ni idea"> <!--Podria ser una lista-->
+                                </div>
+
+                            </section>
+                            
+                        </main>
+
+                        <input type="submit" name="registro" value="Registrar" id="evaluation__types-btn" class="register__btn">
+                        
+
+                    </form>
+                        
+                </article>
+
+                <article class="article__evaluation">
+
+                    <form action="conexión.php" name="evaluation" method="post" class="register__general">
+
+                        <header class="resgister__header">
+                            <h1 class="register__title">Evaluacion</h1>
+                        </header>
+
+                        <main class="register__main">
+
+                            <section class="register__main__section">
+
+                                <div class="register__section__box ">
+
+                                    <label for="evaluation-partial">Parcial:<i class="fa-solid fa-list-ol"></i></label>
+
+                                    <select name="evaluation-partial" id="">
+
+                                        <option value="1">1er Parcial</option>
+                                        <option value="2">2do Parcial</option>
+                                        <option value="3">3er Parcial</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="register__section__box">
+
+                                    <label for="evaluation-type">Tipo evaluacion:<i class="fa-solid fa-list"></i></label>
+                                    
+                                    <select name="evaluation-type" id="">
+
+                                        <option value="1">Actividad Inividual</option>
+                                        <option value="2">Actividad Colab</option>
+                                        <option value="3">Proyecto</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="register__section__box">
+
+                                    <label for="evaluation-percentage">Porcentaje:<i class="fa-solid fa-percent"></i></label>
+                                    
+                                    <select name="evaluation-percentage" id="">
+
+                                        <option value="1">10%</option>
+                                        <option value="2">20%</option>
+                                        <option value="3">30%</option>
+
+                                    </select>
+
+                                </div>
+
+                            </section>
+                            
+                        </main>
+
+                        <input type="submit" name="registro" value="Registrar" id="evaluation-btn" class="register__btn">
+                        
+
+                    </form>
+                        
+                </article>
+
+            </section>
+
+            <!-- Orden detallada de la lista -->
+            <section class="section__details-list">
+                <article class="details__list-user">
+                    <header class="details__list__header-user">
+                        <h2>Lista de Programa</h2>
+                    </header>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <td>Nombre</td>
+                                <td>Apellidos</td>
+                                <td>Telefono</td>
+                                <td>Estatus</td>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>Sebastian</td>
+                                <td>Camargo</td>
+                                <td>2223018506</td>
+                                <td><span class="status delivered">Bueno</span></td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </article>
+            </section>
+        </main>
+    </main>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+
+</html>

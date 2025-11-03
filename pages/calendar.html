@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2do Dashboard</title>
+    <link rel="stylesheet" href="../assets/css/reset.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <main class="container">
+
+        <nav class="navigation">
+            
+            <aside class="sidebar__header">
+
+                <div class="logo">
+                    <span class="logo__container-title">IEU</span>
+                </div>
+
+            </aside>
+            <ul>
+
+                <li>
+                    <a href="../index.html" class="nav__item">
+                        <span class="icon">
+                            <i class="fa-solid fa-users"></i>
+                        </span>
+                        <span class="title">Usuarios</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="catalogs.html" class="nav__item">
+                        <span class="icon">
+                            <i class="fa-solid fa-desktop"></i>
+                        </span>
+                        <span class="title">Catalogos y Programas</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="" class="nav__item active">
+                        <span class="icon">
+                            <i class="fa-solid fa-school"></i>
+                        </span>
+                        <span class="title">Calendario academico</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="management.html"  class="nav__item">
+                        <span class="icon">
+                            <i class="fa-solid fa-book"></i>
+                        </span>
+                        <span class="title">Gestión de grupos</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="evaluations.html" class="nav__item">
+                        <span class="icon">
+                            <i class="fa-solid fa-newspaper"></i>
+                        </span>
+                        <span class="title">Evaluaciones</span>
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <!-- Main  -->
+        <main class="main">
+            <header class="topbar">
+                <nav class="toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </nav>
+
+                <div class="search">
+                    <label>
+                        <input type="text" placeholder="Buscar Grupo...">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </label>
+                </div>
+
+                <figure class="toggle__content-img">
+                    <img src="../assets/imgs/rino__ieu.png" alt="">
+                </figure>
+            </header>
+
+            <!-- Registro de grupo-->
+            <section class="questionnaires active">
+
+                <article class="article__cycle">
+
+                    <form action="conexión.php" name="calendar__cycle" method="post" class="register__general ">
+
+                        <header class="resgister__header">
+                            <h1 class="register__title ">Ciclo</h1>
+                        </header>
+
+                        <main class="register__main ">
+
+                            <section class="register__main__section ">
+
+                                <div class="register__section__box ">
+                                    <label for="calendar__cycle-name">Nombre:<i class="fa-regular fa-face-laugh-beam"></i></label>
+                                    <input type="text" name="calendar__cycle-name" required placeholder="Nombre del ciclo">
+                                </div>
+
+                                <div class="register__section__box ">
+                                    <label for="calendar__cycle-start-date">Fecha inicio:<i class="fa-solid fa-play"></i></label>
+                                    <input type="date" name="calendar__cycle-start-date" required>
+                                </div>
+
+                                <div class="register__section__box ">
+                                    <label for="calendar__cycle-end-date">Fecha final:<i class="fa-solid fa-flag-checkered"></i></label>
+                                    <input type="date" name="calendar__cycle-end-date" required>
+                                </div>
+
+                            </section>
+                            
+                        </main>
+
+                        <input type="submit" name="registro" value="Registrar" id="calendar__cycle-btn" class="register__btn">
+
+                    </form>
+                        
+                </article>
+
+                <article class="article__four-month">
+
+                    <form action="conexión.php" name="calendar__month" method="post" class="register__general ">
+
+                        <header class="resgister__header">
+                            <h1 class="register__title ">Cuatrimestre</h1>
+                        </header>
+
+                        <main class="register__main ">
+
+                            <section class="register__main__section ">
+
+                                <div class="register__section__box ">
+                                    <label for="calendar__month-name">Nombre:<i class="fa-regular fa-face-laugh-beam"></i></label>
+                                    <input type="text" name="calendar__month-name" required placeholder="Nombre del cuatrimestre">
+                                </div>
+
+                                <div class="register__section__box ">
+
+                                    <label for="calendar__month-cycle">Ciclo:<i class="fa-solid fa-arrows-spin"></i></label>
+
+                                    <select name="calendar__month-cycle" id="">
+
+                                        <option value="1">1er CICLO</option>
+                                        <option value="2">2do CICLO</option>
+                                        <option value="3">3er CICLO</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="register__section__box ">
+                                    <label for="calendar__month-start-date">Fecha inicio:<i class="fa-solid fa-play"></i></label>
+                                    <input type="date" name="calendar__month-start-date" required>
+                                </div>
+
+                                <div class="register__section__box ">
+                                    <label for="calendar__month-end-date">Fecha final:<i class="fa-solid fa-flag-checkered"></i></label>
+                                    <input type="date" name="calendar__month-end-date" required>
+                                </div>
+                                
+                                <div class="register__section__box ">
+
+                                    <label for="calendar__month-number">Numero cuatrimestre:<i class="fa-solid fa-list-ol"></i></label>
+
+                                    <select name="calendar__month-number" id="">
+
+                                        <option value="1">1er cuatrimestre</option>
+                                        <option value="2">2do cuatrimestre</option>
+                                        <option value="3">3er cuatrimestre</option>
+
+                                    </select>
+
+                                </div>
+
+                            </section>
+                            
+                        </main>
+
+                        <input type="submit" name="registro" value="Registrar" id="calendar__month-btn" class="register__btn">
+
+                        
+
+                    </form>
+                        
+                </article>
+
+                <article class="article__partial">
+
+                    <form action="conexión.php" name="calendar__partial" method="post" class="register__general ">
+
+                        <header class="resgister__header">
+                            <h1 class="register__title ">Parcial</h1>
+                        </header>
+
+                        <main class="register__main ">
+
+                            <section class="register__main__section ">
+
+                                <div class="register__section__box ">
+
+                                    <label for="calendar__partial-name">Nombre:<i class="fa-regular fa-face-laugh-beam"></i></label>
+
+                                    <input type="text" name="calendar__partial-name" required placeholder="Nombre del parical">
+
+                                </div>
+
+                                <div class="register__section__box ">
+
+                                    <label for="calendar__partial-month">Cuatrimestre:<i class="fa-solid fa-calendar-days"></i></label>
+
+                                    <select name="calendar__partial-month" id="">
+
+                                        <option value="1">1er cuatrimestre</option>
+                                        <option value="2">2do cuatrimestre</option>
+                                        <option value="3">3er cuatrimestre</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="register__section__box ">
+
+                                    <label for="calendar__partial-start-date">Fecha inicio:<i class="fa-solid fa-play"></i></label>
+
+                                    <input type="date" name="calendar__partial-start-date" required>
+
+                                </div>
+
+                                <div class="register__section__box ">
+
+                                    <label for="calendar__partial-end-date">Fecha final:<i class="fa-solid fa-flag-checkered"></i></label>
+
+                                    <input type="date" name="calendar__partial-end-date" required>
+
+                                </div>
+
+                                <div class="register__section__box ">
+
+                                    <label for="calendar__partial-number">Num. Parcial:<i class="fa-solid fa-list-ol"></i></label>
+
+                                    <select name="calendar__partial-number" id="">
+
+                                        <option value="1">1er CICLO</option>
+                                        <option value="2">2do CICLO</option>
+                                        <option value="3">3er CICLO</option>
+
+                                    </select>
+
+                                </div>
+                                
+
+                            </section>
+                            
+                        </main>
+
+                        <input type="submit" name="registro" value="Registrar" id="calendar__partial-btn" class="register__btn">
+
+                        
+
+                    </form>
+                        
+                </article>
+
+            </section>
+
+            
+
+            <!-- Orden detallada de la lista -->
+            <section class="section__details-list">
+                <article class="details__list-user">
+                    <header class="details__list__header-user">
+                        <h2>Lista de Grupo</h2>
+                    </header>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <td>Nombre</td>
+                                <td>Apellidos</td>
+                                <td>Telefono</td>
+                                <td>Estatus</td>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>Sebastian</td>
+                                <td>Camargo</td>
+                                <td>2223018506</td>
+                                <td><span class="status delivered">Bueno</span></td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </article>
+            </section>
+        </main>
+    </main>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+
+</html>
